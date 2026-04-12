@@ -19,6 +19,7 @@
       href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
   </head>
   <body class="font-[Red Hat Display]">
     <header
@@ -31,6 +32,8 @@
       <div class="max-w-440 mx-auto relative">
         <!-- Images -->
         <img
+          data-aos="zoom-out"
+          data-aos-duration="1000"
           src="./images/amenities-page/hero.jpg"
           class="w-full h-full object-cover hidden md:block"
         />
@@ -44,6 +47,8 @@
           class="absolute inset-0 flex items-center justify-center md:justify-start md:px-20"
         >
           <h1
+            data-aos="fade-up"
+            data-aos-delay="200"
             class="text-[70px] xl:text-[100px] min-[1701px]:text-[120px] font-bold leading-tight text-white"
           >
             AMENITIES
@@ -58,7 +63,10 @@
         class="grid lg:grid-cols-2 gap-10 items-center px-10 sm:px-15 min-[1700px]:px-23.75 mx-auto max-w-427.75"
       >
         <!-- LEFT IMAGES -->
-        <div class="max-w-120 max-h-120 mx-auto lg:max-w-206 lg:max-h-172.5">
+        <div
+          data-aos="fade-right"
+          class="max-w-120 max-h-120 mx-auto lg:max-w-206 lg:max-h-172.5"
+        >
           <!-- main image -->
           <img
             src="./images/amenities-page/image-grid.jpg"
@@ -67,7 +75,7 @@
         </div>
 
         <!-- RIGHT CONTENT -->
-        <div>
+        <div data-aos="fade-left">
           <!-- top label -->
           <p
             class="tracking-[6px] text-base min-[1701px]:text-base min-[1701px]:text-[23px] mb-4 text-[#185D6F]"
@@ -95,6 +103,8 @@
           </p>
 
           <div
+            data-aos="fade-up"
+            data-aos-delay="200"
             class="bg-[#F6F6F6] p-10 rounded-[10px] mt-12 mb-12 lg:mb-20 min-[1701px]:mt-15 min-[1701px]:mb-25"
           >
             <div class="flex justify-between items-center font-bold">
@@ -115,9 +125,11 @@
 
           <!-- CONTACT US BUTTON -->
           <button
+            data-aos="zoom-in"
+            data-aos-delay="200"
             class="sm:ml-6 bg-[#25758A] text-white px-8 min-[1701px]:px-11.25 font-semibold py-3.75 rounded-xl font-[Jost] transition lg:hover:bg-[#0f4452] lg:active:scale-95"
           >
-            Contact Us
+            <a href="./locations.html#contact"> Contact Us </a>
           </button>
         </div>
       </div>
@@ -128,7 +140,10 @@
         class="grid lg:grid-cols-2 gap-10 items-center px-10 sm:px-15 min-[1700px]:px-23.75 mx-auto max-w-427.75"
       >
         <!-- LEFT IMAGES -->
-        <div class="max-w-120 max-h-120 mx-auto lg:max-w-206 lg:max-h-172.5">
+        <div
+          data-aos="fade-right"
+          class="max-w-120 max-h-120 mx-auto lg:max-w-206 lg:max-h-172.5"
+        >
           <!-- main image -->
           <img
             src="./images/amenities-page/image.jpg"
@@ -137,7 +152,7 @@
         </div>
 
         <!-- RIGHT CONTENT -->
-        <div class="">
+        <div data-aos="fade-left">
           <!-- top label -->
           <p
             class="tracking-[6px] text-base min-[1701px]:text-base min-[1701px]:text-[23px] mb-4 text-[#185D6F]"
@@ -168,38 +183,66 @@
           <div
             class="flex flex-col gap-y-3 mt-8 mb-12 text-sm xl:text-base min-[1701px]:text-[19px] font-[Jost] text-[#403F3F]"
           >
-            <div class="flex items-center gap-2">
-              <span><img src="./images/home-page/check.svg" alt="" /></span>
+            <div
+              data-aos="fade-up"
+              data-aos-delay="100"
+              class="flex items-center gap-2"
+            >
+              <span><img src="./images/check.svg" /></span>
               <p>We use the latest diagnostic equipment</p>
             </div>
 
-            <div class="flex items-center gap-2">
-              <span><img src="./images/home-page/check.svg" alt="" /></span>
+            <div
+              data-aos="fade-up"
+              data-aos-delay="200"
+              class="flex items-center gap-2"
+            >
+              <span><img src="./images/check.svg" /></span>
               <p>We are a member of Professional Service</p>
             </div>
 
-            <div class="flex items-center gap-2">
-              <span><img src="./images/home-page/check.svg" alt="" /></span>
+            <div
+              data-aos="fade-up"
+              data-aos-delay="300"
+              class="flex items-center gap-2"
+            >
+              <span><img src="./images/check.svg" /></span>
               <p>Automotive service our clients receive</p>
             </div>
 
-            <div class="flex items-center gap-2">
-              <span><img src="./images/home-page/check.svg" alt="" /></span>
+            <div
+              data-aos="fade-up"
+              data-aos-delay="400"
+              class="flex items-center gap-2"
+            >
+              <span><img src="./images/check.svg" /></span>
               <p>We use the latest diagnostic equipment</p>
             </div>
 
-            <div class="flex items-center gap-2">
-              <span><img src="./images/home-page/check.svg" alt="" /></span>
+            <div
+              data-aos="fade-up"
+              data-aos-delay="500"
+              class="flex items-center gap-2"
+            >
+              <span><img src="./images/check.svg" /></span>
               <p>We are a member of Professional Service</p>
             </div>
 
-            <div class="flex items-center gap-2">
-              <span><img src="./images/home-page/check.svg" alt="" /></span>
+            <div
+              data-aos="fade-up"
+              data-aos-delay="600"
+              class="flex items-center gap-2"
+            >
+              <span><img src="./images/check.svg" /></span>
               <p>Automotive service our clients receive</p>
             </div>
 
-            <div class="flex items-center gap-2">
-              <span><img src="./images/home-page/check.svg" alt="" /></span>
+            <div
+              data-aos="fade-up"
+              data-aos-delay="700"
+              class="flex items-center gap-2"
+            >
+              <span><img src="./images/check.svg" /></span>
               <p>We use the latest diagnostic equipment</p>
             </div>
           </div>
@@ -223,6 +266,7 @@
       >
         <!-- text -->
         <div
+          data-aos="zoom-in"
           class="flex flex-col items-center sm:items-start sm:flex-row gap-4 text-white text-xl sm:text-2xl md:text-3xl min-[1701px]:text-[38px] font-semibold text-center"
         >
           <span>Need Any Business Consultancy?</span>
@@ -235,90 +279,135 @@
 
         <!-- button -->
         <button
+          data-aos="fade-up"
+          data-aos-delay="200"
           class="bg-[#145566] mt-6 lg:mt-0 text-sm md:text-base min-[1701px]:text-[18px] text-white px-11.25 py-3.75 rounded-xl font-semibold font-[Jost] transition lg:hover:bg-[#0f4452] lg:active:scale-95"
         >
-          Contact Us
+          <a href="./locations.html#contact"> Contact Us </a>
         </button>
       </div>
     </section>
 
     <!-- CUSTOMER'S FEEDBACK -->
     <section class="py-25 min-[1701px]:py-53.75">
-      <div class="bg-[#F6F6F6] text-center pt-13.5 pb-20 max-[640px]:px-7 max-[930px]:px-20 px-30 lg:px-40 max-w-480 mx-auto">
+      <div
+        class="bg-[#F6F6F6] text-center pt-13.5 pb-20 max-[640px]:px-7 max-[930px]:px-20 px-30 lg:px-40 max-w-480 mx-auto"
+      >
         <!-- CONTENT -->
-         <div class="max-w-436.25 mx-auto">
+        <div class="max-w-436.25 mx-auto">
+          <p
+            data-aos="fade-up"
+            class="tracking-[6px] text-base min-[1701px]:text-base min-[1701px]:text-[23px] text-[#185D6F]"
+          >
+            Feedbacks
+          </p>
 
-           <p
-             class="tracking-[6px] text-base min-[1701px]:text-base min-[1701px]:text-[23px] text-[#185D6F]"
-           >
-             Feedbacks
-           </p>
-   
-           <!-- heading -->
-           <h2
-             class="text-4xl 2xl:text-[56px] min-[1701px]:text-[71px] font-bold uppercase mb-20"
-           >
-             Customer Feebacks
-           </h2>
-   
-           <!-- REVIEWS -->
-           <div class="flex max-[930px]:flex-col gap-6 max-w-350 mx-auto">
-             <div class=" max-w-174.75 max-h-106.5 drop-shadow-xl mx-auto">
-               <div class="bg-white text-start text-[#5D666F] text-base 2xl:text-xl p-10 rounded-t-[10px]">
-                 <div class="flex gap-3">
-                   <div class="w-20 h-20">
-                     <img src="./images/amenities-page/customer1.jpg" alt="" />
-                   </div>
-                   <div>
-                     <p class="text-[#1C2539] font-bold">David Smith</p>
-                     <p class="text-[14px] 2xl:text-[18px]">Finance</p>
-                   </div>
-                 </div>
-                 <p class="leading-8">
-                   “Dabus nisl aliquet congue tellus nascetur lectus pien mattis
-                   arcu dictums augue volutpat felis etiam suspen disse rhoncus
-                   mauris dignissim ante”
-                 </p>
-               </div>
-               <div class="bg-white text-start text-[#5D666F] px-10 py-3 rounded-b-[10px] mt-2 flex justify-between">
-               <img class="w-6 h-6 sm:w-10 sm:h-10" src="./images/amenities-page/google.svg" alt="">
-               <img class="max-[640px]:h-6 object-contain" src="./images/amenities-page/5stars.jpg" alt="">
-               </div>
-             </div>
-             <div class=" max-w-174.75 max-h-106.5 drop-shadow-xl mx-auto">
-               <div class="bg-white text-start text-[#5D666F] text-base 2xl:text-xl p-10 rounded-t-[10px]">
-                 <div class="flex gap-3">
-                   <div class="w-20 h-20">
-                     <img src="./images/amenities-page/customer2.jpg" alt="" />
-                   </div>
-                   <div>
-                     <p class="text-[#1C2539] font-bold">Mark Jone</p>
-                     <p class="text-[14px] 2xl:text-[18px]">Finance</p>
-                   </div>
-                 </div>
-                 <p class="leading-8">
-                   “Dabus nisl aliquet congue tellus nascetur lectus pien mattis
-                   arcu dictums augue volutpat felis etiam suspen disse rhoncus
-                   mauris dignissim ante”
-                 </p>
-               </div>
-               <div class="bg-white text-start text-[#5D666F] px-10 py-3 rounded-b-[10px] mt-2 flex justify-between">
-               <img class="w-6 h-6 sm:w-10 sm:h-10" src="./images/amenities-page/google.svg" alt="">
-               <img class="max-[640px]:h-6 object-contain" src="./images/amenities-page/4stars.jpg" alt="">
-               </div>
-             </div>
-           </div>
-         </div>
+          <!-- heading -->
+          <h2
+            data-aos="fade-up"
+            data-aos-delay="100"
+            class="text-4xl 2xl:text-[56px] min-[1701px]:text-[71px] font-bold uppercase mb-20"
+          >
+            Customer Feebacks
+          </h2>
+
+          <!-- REVIEWS -->
+          <div class="flex max-[930px]:flex-col gap-6 max-w-350 mx-auto">
+            <div
+              data-aos="fade-up"
+              data-aos-delay="200"
+              class="max-w-174.75 max-h-106.5 drop-shadow-xl mx-auto"
+            >
+              <div
+                class="bg-white text-start text-[#5D666F] text-base 2xl:text-xl p-10 rounded-t-[10px]"
+              >
+                <div class="flex gap-3">
+                  <div class="w-20 h-20">
+                    <img
+                      src="./images/amenities-page/customer1.jpg"
+                      alt="customer"
+                    />
+                  </div>
+                  <div>
+                    <p class="text-[#1C2539] font-bold">David Smith</p>
+                    <p class="text-[14px] 2xl:text-[18px]">Finance</p>
+                  </div>
+                </div>
+                <p class="leading-8">
+                  “Dabus nisl aliquet congue tellus nascetur lectus pien mattis
+                  arcu dictums augue volutpat felis etiam suspen disse rhoncus
+                  mauris dignissim ante”
+                </p>
+              </div>
+              <div
+                class="bg-white text-start text-[#5D666F] px-10 py-3 rounded-b-[10px] mt-2 flex justify-between"
+              >
+                <img
+                  class="w-6 h-6 sm:w-10 sm:h-10"
+                  src="./images/amenities-page/google.svg"
+                  alt="google-logo"
+                />
+                <img
+                  class="max-[640px]:h-6 object-contain"
+                  src="./images/amenities-page/5stars.jpg"
+                  alt="ratings"
+                />
+              </div>
+            </div>
+            <div
+              data-aos="fade-up"
+              data-aos-delay="300"
+              class="max-w-174.75 max-h-106.5 drop-shadow-xl mx-auto"
+            >
+              <div
+                class="bg-white text-start text-[#5D666F] text-base 2xl:text-xl p-10 rounded-t-[10px]"
+              >
+                <div class="flex gap-3">
+                  <div class="w-20 h-20">
+                    <img
+                      src="./images/amenities-page/customer2.jpg"
+                      alt="customer"
+                    />
+                  </div>
+                  <div>
+                    <p class="text-[#1C2539] font-bold">Mark Jone</p>
+                    <p class="text-[14px] 2xl:text-[18px]">Finance</p>
+                  </div>
+                </div>
+                <p class="leading-8">
+                  “Dabus nisl aliquet congue tellus nascetur lectus pien mattis
+                  arcu dictums augue volutpat felis etiam suspen disse rhoncus
+                  mauris dignissim ante”
+                </p>
+              </div>
+              <div
+                class="bg-white text-start text-[#5D666F] px-10 py-3 rounded-b-[10px] mt-2 flex justify-between"
+              >
+                <img
+                  class="w-6 h-6 sm:w-10 sm:h-10"
+                  src="./images/amenities-page/google.svg"
+                  alt="google-logo"
+                />
+                <img
+                  class="max-[640px]:h-6 object-contain"
+                  src="./images/amenities-page/4stars.jpg"
+                  alt="ratings"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
     <!-- TEAM -->
     <section
-      class="py-20 xl:pt-25 xl:pb-35 px-6 lg:px-15 min-[1701px]:pt-40 min-[1701px]:pb-45 pb-24"
+      class="py-20 xl:py-25 px-6 lg:px-15 min-[1701px]:pt-40 min-[1701px]:pb-45 pb-24"
     >
       <div class="max-w-429.25 mx-auto px-6 text-center">
         <!-- top label -->
         <p
+          data-aos="fade-up"
           class="text-[#25758A] tracking-widest uppercase text-base min-[1701px]:text-[23px] mb-3"
         >
           Our Experts
@@ -326,6 +415,8 @@
 
         <!-- heading -->
         <h2
+          data-aos="fade-up"
+          data-aos-delay="100"
           class="text-4xl xl:text-5xl min-[1701px]:text-[81px] font-[Jost] uppercase font-semibold"
         >
           Our Team Mates
@@ -336,7 +427,7 @@
           class="grid md:grid-cols-2 lg:grid-cols-3 gap-5 xl:gap-10 justify-items-center mt-20 mb-25"
         >
           <!-- CARD -->
-          <div class="relative">
+          <div data-aos="fade-up" data-aos-delay="100" class="relative">
             <img
               src="./images/member-1.jpg"
               class="rounded-2xl w-full object-cover h-100 md:h-125 transition lg:hover:scale-105"
@@ -372,7 +463,11 @@
           </div>
 
           <!-- CARD -->
-          <div class="relative mt-25 md:mt-0">
+          <div
+            data-aos="fade-up"
+            data-aos-delay="200"
+            class="relative mt-25 md:mt-0"
+          >
             <img
               src="./images/member-2.jpg"
               class="rounded-2xl w-full object-cover h-100 md:h-125 transition lg:hover:scale-105"
@@ -409,6 +504,8 @@
 
           <!-- CARD -->
           <div
+            data-aos="fade-up"
+            data-aos-delay="300"
             class="relative md:col-span-2 lg:col-span-1 col-start-1 mt-25 lg:mt-0 lg:col-start-auto justify-self-center"
           >
             <img
@@ -463,7 +560,7 @@
         class="relative flex flex-col xl:flex-row xl:items-end justify-between px-6 py-20 text-white max-w-7xl mx-auto"
       >
         <!-- Text -->
-        <div class="xl:flex-1">
+        <div data-aos="fade-up" class="xl:flex-1">
           <p
             class="uppercase tracking-[4px] text-sm min-[1701px]:text-[23px] opacity-80 mb-2"
           >
@@ -478,7 +575,7 @@
         </div>
 
         <!-- Form -->
-        <div class="xl:flex-1">
+        <div data-aos="fade-up" data-aos-delay="200" class="xl:flex-1">
           <div
             class="flex flex-col sm:flex-row items-stretch gap-4 max-w-2xl sm:-space-x-20 xl:p-4 mx-auto xl:mx-0"
           >
@@ -501,6 +598,7 @@
     <!-- FOOTER -->
     <footer id="footer" class="bg-[#145566] text-white font-[Jost]"></footer>
     <!-- JS -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
     <script src="./scripts/global.js"></script>
   </body>
 </html>

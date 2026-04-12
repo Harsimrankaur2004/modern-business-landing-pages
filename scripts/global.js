@@ -1,3 +1,11 @@
+document.addEventListener("DOMContentLoaded", () => {
+  AOS.init({
+    duration: 700,
+    once: true,
+    easing: "ease-in-out",
+  });
+});
+
 const header = document.getElementById("header");
 const footer = document.getElementById("footer");
 
@@ -21,7 +29,7 @@ header.innerHTML = `
           <button
             class="ml-4 bg-[#145566] transition lg:hover:bg-[#0f4452] lg:active:scale-95 text-white px-8 py-3 rounded-xl font-semibold"
           >
-            Contact Us
+            <a href="./locations.html#contact"> Contact Us </a>
           </button>
         </div>
         <button id="menuBtn" class="lg:hidden relative z-50">
@@ -73,7 +81,7 @@ footer.innerHTML = `
           <img
             class="max-w-50 xl:w-full"
             src="./images/white-logo.svg"
-            alt=""
+            alt="logo"
           />
           <p
             class="text-base min-[1701px]:text-[18px] text-white leading-6 xl:leading-10 mt-4 max-w-xs"
@@ -137,13 +145,13 @@ footer.innerHTML = `
 
             <div class="flex gap-4">
               <a class="transition lg:hover:scale-105" href="#">
-                <img src="./images/white-facebook.svg" alt="" />
+                <img src="./images/white-facebook.svg" />
               </a>
               <a class="transition lg:hover:scale-105" href="#">
-                <img src="./images/white-twitter.svg" alt="" />
+                <img src="./images/white-twitter.svg" />
               </a>
               <a class="transition lg:hover:scale-105" href="#">
-                <img src="./images/white-instagram.svg" alt="" />
+                <img src="./images/white-instagram.svg" />
               </a>
             </div>
           </div>

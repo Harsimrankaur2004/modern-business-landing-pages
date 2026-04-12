@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="scroll-pt-25">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -19,6 +19,7 @@
       href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
   </head>
   <body class="font-[Red Hat Display]">
     <header
@@ -31,6 +32,8 @@
       <div class="max-w-440 mx-auto relative">
         <!-- Images -->
         <img
+          data-aos="zoom-out"
+          data-aos-duration="1000"
           src="./images/locations-page/hero.jpg"
           class="w-full h-full object-cover hidden md:block"
         />
@@ -44,6 +47,8 @@
           class="absolute inset-0 flex items-center justify-center md:justify-start md:px-25"
         >
           <h1
+            data-aos="fade-up"
+            data-aos-delay="200"
             class="text-[70px] xl:text-[100px] min-[1701px]:text-[120px] font-bold leading-tight text-white"
           >
             Locations
@@ -57,16 +62,17 @@
       <!-- TOP SECTION -->
       <div class="max-w-350 mx-auto grid lg:grid-cols-5">
         <!-- MAP (BIGGER) -->
-        <div class="w-full h-125 lg:h-auto lg:col-span-3">
+        <div data-aos="fade" class="w-full h-125 lg:h-auto lg:col-span-3">
           <iframe
-            src="https://maps.google.com/maps?q=1130%2017th%20Ave%20S%20Great%20Falls%20MT&t=&z=13&ie=UTF8&iwloc=&output=embed"
+            src="https://maps.google.com/maps?q=1130+17th+Avenue+South,+Great+Falls,+MT+59405&output=embed"
             class="w-full h-full border-0"
             loading="lazy"
           ></iframe>
         </div>
 
         <!-- FORM (SMALLER) -->
-        <div
+        <div id="contact"
+          data-aos="fade-left"
           class="bg-[#F6F6F6] px-6 md:px-12 py-12 flex flex-col justify-center lg:col-span-2"
         >
           <h2 class="text-[40px] font-bold">Get In Touch!</h2>
@@ -78,24 +84,32 @@
 
           <form class="space-y-7">
             <input
+              data-aos="fade-up"
+              data-aos-delay="100"
               type="text"
               placeholder="Your Name"
               class="text-[12px] w-full p-4 rounded-[10px] shadow-[0_5px_5px_rgba(0,0,0,0.2)] bg-white focus:outline-none focus:ring-2 focus:ring-teal-600"
             />
 
             <input
+              data-aos="fade-up"
+              data-aos-delay="200"
               type="email"
               placeholder="Your Email"
               class="text-[12px] w-full p-4 rounded-[10px] shadow-[0_5px_5px_rgba(0,0,0,0.2)] bg-white focus:outline-none focus:ring-2 focus:ring-teal-600"
             />
 
             <input
+              data-aos="fade-up"
+              data-aos-delay="300"
               type="text"
               placeholder="Phone Number"
               class="text-[12px] w-full p-4 rounded-[10px] shadow-[0_5px_5px_rgba(0,0,0,0.2)] bg-white focus:outline-none focus:ring-2 focus:ring-teal-600"
             />
 
             <textarea
+              data-aos="fade-up"
+              data-aos-delay="400"
               rows="5"
               placeholder="Message.."
               class="text-[12px] w-full p-4 rounded-[10px] shadow-[0_5px_5px_rgba(0,0,0,0.2)] bg-white focus:outline-none focus:ring-2 focus:ring-teal-600"
@@ -116,24 +130,32 @@
         class="max-w-275 mx-auto min-[1701px]:pt-40 pt-25 pb-16 px-6 flex flex-col md:flex-row items-center justify-between gap-10 text-center"
       >
         <!-- LOCATION -->
-        <div class="flex flex-col items-center gap-4">
+        <div
+          data-aos="fade-up"
+          data-aos-delay="100"
+          class="flex flex-col items-center gap-4"
+        >
           <img
             class="w-10 min-[1701px]:w-fit"
             src="./images/locations-page/icon3.svg"
-            alt=""
+            alt="location"
           />
           <p class="font-semibold min-[1701px]:text-xl">
             1130 17TH AVENUE SOUTH <br />
-            GREAT FALLS, MT
+            GREAT FALLS, MT 59405
           </p>
         </div>
 
         <!-- EMAIL -->
-        <div class="flex flex-col items-center gap-4">
+        <div
+          data-aos="fade-up"
+          data-aos-delay="200"
+          class="flex flex-col items-center gap-4"
+        >
           <img
             class="w-10 min-[1701px]:w-fit"
             src="./images/locations-page/icon2.svg"
-            alt=""
+            alt="email"
           />
           <p class="font-semibold min-[1701px]:text-xl">
             INFO@THEIVYATGREATFALLS.COM
@@ -141,13 +163,17 @@
         </div>
 
         <!-- PHONE -->
-        <div class="flex flex-col items-center gap-4">
+        <div
+          data-aos="fade-up"
+          data-aos-delay="300"
+          class="flex flex-col items-center gap-4"
+        >
           <img
             class="w-10 min-[1701px]:w-fit"
             src="./images/locations-page/icon1.svg"
-            alt=""
+            alt="phone"
           />
-          <p class="font-semibold min-[1701px]:text-xl">+1 (406) 771–4500</p>
+          <p class="font-semibold min-[1701px]:text-xl">+1 (406) 771-4500</p>
         </div>
       </div>
     </section>
@@ -155,6 +181,7 @@
     <!-- FOOTER -->
     <footer id="footer" class="bg-[#145566] text-white font-[Jost]"></footer>
     <!-- JS -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
     <script src="./scripts/global.js"></script>
   </body>
 </html>

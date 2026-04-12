@@ -19,6 +19,7 @@
       href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
   </head>
   <body class="font-[Red Hat Display]">
     <header
@@ -31,6 +32,8 @@
       <div class="max-w-440 mx-auto relative">
         <!-- Images -->
         <img
+          data-aos="zoom-out"
+          data-aos-duration="1000"
           src="./images/careers-page/hero.jpg"
           class="w-full h-full object-cover hidden md:block"
         />
@@ -44,6 +47,8 @@
           class="absolute inset-0 flex items-center justify-center md:justify-start md:px-25"
         >
           <h1
+            data-aos="fade-up"
+            data-aos-delay="200"
             class="text-[70px] xl:text-[100px] min-[1701px]:text-[120px] font-bold leading-tight text-white"
           >
             Careers
@@ -58,7 +63,7 @@
         class="pt-28 pb-32 grid grid-rows-1 lg:grid-cols-2 gap-20 min-[1701px]:gap-24.5 items-center px-10 sm:px-15 min-[1700px]:px-23.75 max-w-[1617.57px] mx-auto"
       >
         <!-- LEFT IMAGES -->
-        <div>
+        <div data-aos="fade-right">
           <!-- top label -->
           <p
             class="tracking-[6px] text-base min-[1701px]:text-base min-[1701px]:text-[23px] mb-4 text-[#185D6F]"
@@ -96,12 +101,12 @@
             <div
               class="flex items-center gap-2 p-5 border border-[#25758A] mb-3"
             >
-              <span><img src="./images/check.svg" alt="" /></span>
+              <span><img src="./images/check.svg" /></span>
               <p>We use the latest diagnostic equipment</p>
             </div>
 
             <div class="flex items-center gap-2 p-5 border border-[#25758A]">
-              <span><img src="./images/check.svg" alt="" /></span>
+              <span><img src="./images/check.svg" /></span>
               <p>We use the latest diagnostic equipment</p>
             </div>
           </div>
@@ -112,13 +117,16 @@
             <button
               class="bg-[#145566] text-white px-8 min-[1701px]:px-11.25 font-semibold py-3.75 rounded-xl font-[Jost] transition lg:hover:bg-[#0f4452] lg:active:scale-95"
             >
-              Contact Us
+              <a href="./locations.html#contact"> Contact Us </a>
             </button>
           </div>
         </div>
 
         <!-- RIGHT CONTENT -->
-        <div class="max-w-120 max-h-120 mx-auto lg:max-w-206 lg:max-h-172.5">
+        <div
+          data-aos="fade-left"
+          class="max-w-120 max-h-120 mx-auto lg:max-w-206 lg:max-h-172.5"
+        >
           <!-- main image -->
           <img
             src="./images/careers-page/image.jpg"
@@ -132,6 +140,7 @@
       <div class="max-w-7xl mx-auto px-6 text-center">
         <!-- Top small heading -->
         <p
+          data-aos="fade-up"
           class="tracking-[0.3em] text-[#185D6F] uppercase mb-4 text-base min-[1701px]:text-base min-[1701px]:text-[23px]"
         >
           Our Benefit
@@ -139,6 +148,7 @@
 
         <!-- Main heading -->
         <h2
+          data-aos="fade-up"
           class="text-5xl xl:text-[65px] min-[1701px]:text-[81px] font-bold text-[#111111] mb-16"
         >
           WHY YOU CHOOSE ASRI?
@@ -149,9 +159,17 @@
           class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 text-left justify-self-center"
         >
           <!-- Item 1 -->
-          <div class="flex items-center gap-4">
+          <div
+            data-aos="fade-up"
+            data-aos-delay="100"
+            class="flex items-center gap-4"
+          >
             <div>
-              <img class="w-15 min-[1701px]:w-fit" src="./images/careers-page/icon-folder1/icon1.svg" alt="" />
+              <img
+                class="w-15 min-[1701px]:w-fit"
+                src="./images/careers-page/icon-folder1/icon1.svg"
+                alt="icon"
+              />
             </div>
             <p
               class="text-lg min-[1701px]:text-[25px] font-medium text-[#343434]"
@@ -161,9 +179,17 @@
           </div>
 
           <!-- Item 2 -->
-          <div class="flex items-center gap-4">
+          <div
+            data-aos="fade-up"
+            data-aos-delay="200"
+            class="flex items-center gap-4"
+          >
             <div>
-              <img class="w-15 min-[1701px]:w-fit" src="./images/careers-page/icon-folder1/icon2.svg" alt="" />
+              <img
+                class="w-15 min-[1701px]:w-fit"
+                src="./images/careers-page/icon-folder1/icon2.svg"
+                alt="icon"
+              />
             </div>
             <p
               class="text-lg min-[1701px]:text-[25px] font-medium text-[#343434]"
@@ -173,9 +199,17 @@
           </div>
 
           <!-- Item 3 -->
-          <div class="flex items-center gap-4">
+          <div
+            data-aos="fade-up"
+            data-aos-delay="300"
+            class="flex items-center gap-4"
+          >
             <div>
-              <img class="w-15 min-[1701px]:w-fit" src="./images/careers-page/icon-folder1/icon3.svg" alt="" />
+              <img
+                class="w-15 min-[1701px]:w-fit"
+                src="./images/careers-page/icon-folder1/icon3.svg"
+                alt="icon"
+              />
             </div>
             <p
               class="text-lg min-[1701px]:text-[25px] font-medium text-[#343434]"
@@ -185,9 +219,17 @@
           </div>
 
           <!-- Item 4 -->
-          <div class="flex items-center gap-4">
+          <div
+            data-aos="fade-up"
+            data-aos-delay="400"
+            class="flex items-center gap-4"
+          >
             <div>
-              <img class="w-15 min-[1701px]:w-fit" src="./images/careers-page/icon-folder1/icon4.svg" alt="" />
+              <img
+                class="w-15 min-[1701px]:w-fit"
+                src="./images/careers-page/icon-folder1/icon4.svg"
+                alt="icon"
+              />
             </div>
             <p
               class="text-lg min-[1701px]:text-[25px] font-medium text-[#343434]"
@@ -202,7 +244,7 @@
     <section class="py-20">
       <div class="max-w-7xl mx-auto">
         <!-- Heading -->
-        <div class="text-center mb-16 px-6">
+        <div data-aos="fade-up" class="text-center mb-16 px-6">
           <p
             class="tracking-[0.3em] text-[#185D6F] uppercase text-base min-[1701px]:text-base min-[1701px]:text-[23px] mb-4"
           >
@@ -217,9 +259,14 @@
         </div>
 
         <!-- Content -->
-        <div class="grid lg:grid-cols-2 gap-12 items-center bg-[#F6F6F6] p-15 max-[500px]:px-7">
+        <div
+          class="grid lg:grid-cols-2 gap-12 items-center bg-[#F6F6F6] p-15 max-[500px]:px-7"
+        >
           <!-- LEFT: Categories -->
-          <div class="grid grid-cols-2 sm:grid-cols-3 gap-6">
+          <div
+            data-aos="fade-right"
+            class="grid grid-cols-2 sm:grid-cols-3 gap-6"
+          >
             <!-- Card -->
             <div
               class="bg-white p-6 shadow-[4px_4px_10px_rgba(0,0,0,0.2)] rounded-[5px] flex flex-col justify-between items-center lg:hover:shadow-lg transition"
@@ -227,7 +274,7 @@
               <div>
                 <img
                   src="./images/careers-page/icon-folder2/home-icon.svg"
-                  alt=""
+                  alt="home"
                 />
               </div>
               <p
@@ -243,7 +290,7 @@
               <div>
                 <img
                   src="./images/careers-page/icon-folder2/car-icon.svg"
-                  alt=""
+                  alt="car"
                 />
               </div>
               <p
@@ -259,7 +306,7 @@
               <div>
                 <img
                   src="./images/careers-page/icon-folder2/health-icon.svg"
-                  alt=""
+                  alt="health"
                 />
               </div>
               <p
@@ -275,7 +322,7 @@
               <div>
                 <img
                   src="./images/careers-page/icon-folder2/business-icon.svg"
-                  alt=""
+                  alt="business"
                 />
               </div>
               <p
@@ -291,7 +338,7 @@
               <div>
                 <img
                   src="./images/careers-page/icon-folder2/health-icon.svg"
-                  alt=""
+                  alt="health"
                 />
               </div>
               <p
@@ -307,7 +354,7 @@
               <div>
                 <img
                   src="./images/careers-page/icon-folder2/plane-icon.svg"
-                  alt=""
+                  alt="plane"
                 />
               </div>
               <p
@@ -323,7 +370,7 @@
               <div>
                 <img
                   src="./images/careers-page/icon-folder2/retire-icon.svg"
-                  alt=""
+                  alt="retire"
                 />
               </div>
               <p
@@ -339,7 +386,7 @@
               <div>
                 <img
                   src="./images/careers-page/icon-folder2/pet-icon.svg"
-                  alt=""
+                  alt="pet"
                 />
               </div>
               <p
@@ -355,7 +402,7 @@
               <div>
                 <img
                   src="./images/careers-page/icon-folder2/water-icon.svg"
-                  alt=""
+                  alt="water"
                 />
               </div>
               <p
@@ -370,36 +417,44 @@
           <div>
             <form class="grid grid-cols-1 sm:grid-cols-2 gap-6">
               <input
+                data-aos="fade-up"
+                data-aos-delay="100"
                 type="text"
                 placeholder="Your Name"
-                class="w-full p-6 text-[12px] rounded-[10px]  shadow-[4px_4px_10px_rgba(0,0,0,0.2)] focus:outline-none"
+                class="w-full p-6 text-[12px] rounded-[10px] shadow-[4px_4px_10px_rgba(0,0,0,0.2)] focus:outline-none"
               />
 
               <input
+                data-aos="fade-up"
+                data-aos-delay="200"
                 type="email"
                 placeholder="Your Email"
-                class="w-full p-6 text-[12px] rounded-[10px]  shadow-[4px_4px_10px_rgba(0,0,0,0.2)] focus:outline-none"
+                class="w-full p-6 text-[12px] rounded-[10px] shadow-[4px_4px_10px_rgba(0,0,0,0.2)] focus:outline-none"
               />
 
               <input
+                data-aos="fade-up"
+                data-aos-delay="300"
                 type="text"
                 placeholder="Your Address"
-                class="w-full p-6 text-[12px] rounded-[10px]  shadow-[4px_4px_10px_rgba(0,0,0,0.2)] focus:outline-none"
+                class="w-full p-6 text-[12px] rounded-[10px] shadow-[4px_4px_10px_rgba(0,0,0,0.2)] focus:outline-none"
               />
 
               <input
+                data-aos="fade-up"
+                data-aos-delay="400"
                 type="text"
                 placeholder="Your Number"
-                class="w-full p-6 text-[12px] rounded-[10px]  shadow-[4px_4px_10px_rgba(0,0,0,0.2)] focus:outline-none"
+                class="w-full p-6 text-[12px] rounded-[10px] shadow-[4px_4px_10px_rgba(0,0,0,0.2)] focus:outline-none"
               />
             </form>
 
             <!-- Button -->
-            <div class="mt-8">
+            <div data-aos="fade-up" data-aos-delay="500" class="mt-8">
               <button
                 class="bg-[#145566] text-white px-8 min-[1701px]:px-11.25 font-semibold py-3.75 rounded-xl font-[Jost] transition lg:hover:bg-[#0f4452] lg:active:scale-95"
               >
-                Contact Us
+                <a href="./locations.html#contact"> Contact Us </a>
               </button>
             </div>
           </div>
@@ -410,6 +465,7 @@
     <!-- FOOTER -->
     <footer id="footer" class="bg-[#145566] text-white font-[Jost]"></footer>
     <!-- JS -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
     <script src="./scripts/global.js"></script>
   </body>
 </html>

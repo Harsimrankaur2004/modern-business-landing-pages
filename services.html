@@ -19,6 +19,7 @@
       href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
   </head>
   <body class="font-[Red Hat Display]">
     <header
@@ -31,6 +32,8 @@
       <div class="max-w-440 mx-auto relative">
         <!-- Images -->
         <img
+          data-aos="zoom-out"
+          data-aos-duration="1000"
           src="./images/services-page/hero.jpg"
           class="w-full h-full object-cover hidden md:block"
         />
@@ -44,6 +47,8 @@
           class="absolute inset-0 flex items-center justify-center md:justify-start md:px-25"
         >
           <h1
+            data-aos="fade-up"
+            data-aos-delay="200"
             class="text-[70px] xl:text-[100px] min-[1701px]:text-[120px] font-bold leading-tight text-white"
           >
             Our Services
@@ -58,16 +63,21 @@
         class="max-w-430 mx-auto flex flex-col lg:flex-row gap-10 items-stretch"
       >
         <!-- LEFT: IMAGE (WIDER) -->
-        <div class="lg:basis-[60%] xl:basis-[65%]">
+        <div
+          data-aos="fade-right"
+          data-aos-duration="500"
+          class="lg:basis-[60%] xl:basis-[65%]"
+        >
           <img
             src="./images/services-page/group.jpg"
-            alt=""
             class="w-full h-full object-cover rounded-2xl"
           />
         </div>
 
         <!-- RIGHT: SERVICES (NARROWER) -->
         <div
+          data-aos="fade-left"
+          data-aos-duration="500"
           class="lg:basis-[40%] xl:basis-[35%] bg-[#F6F6F6] py-10 px-8 md:px-10 rounded-2xl flex flex-col"
         >
           <h2 class="font-bold text-3xl mb-6">Our Services</h2>
@@ -119,18 +129,21 @@
       </div>
     </section>
 
+    <!-- BUSINESS GROWTH -->
     <section class="py-20 px-6 md:px-20 bg-white">
       <div class="max-w-350 mx-auto xl:relative">
         <!-- LEFT -->
         <div class="mb-12">
-          
           <div class="xl:max-w-200 min-[1720px]:max-w-245 w-full">
             <h2
+              data-aos="fade-up"
               class="text-3xl md:text-4xl xl:text-5xl min-[1720px]:text-[75px] font-semibold mb-4"
             >
               Business Growth Management
             </h2>
             <p
+              data-aos="fade-up"
+              data-aos-delay="150"
               class="text-[#403F3F] text-sm min-[1720px]:text-xl leading-8 min-[1720px]:leading-12 font-[Jost] mt-10"
             >
               Continually myocardinate holistic mindshare with client-based web
@@ -141,6 +154,8 @@
               Enthusiastically transform distinctive collaboration.
             </p>
             <p
+              data-aos="fade-up"
+              data-aos-delay="150"
               class="text-[#403F3F] text-sm min-[1720px]:text-xl leading-8 min-[1720px]:leading-12 font-[Jost] mt-5 min-[1720px]:mt-10 mb-10"
             >
               Intrinsicly coordinate multifunctional functionalities reliable
@@ -157,64 +172,88 @@
           >
             <!-- CARD -->
             <div
+              data-aos="zoom-in"
+              data-aos-delay="100"
               class="p-5 xl:p-10 bg-white shadow-[0_0_10px_rgba(0,0,0,0.2)] rounded-r-[10px] border-l-4 border-[#145566] flex gap-5 items-center"
             >
-              <div class="">
-                <img src="./images/services-page/icons/icon1.svg" alt="" />
+              <div>
+                <img src="./images/services-page/icons/icon1.svg" />
               </div>
               <div>
-                <h4 class="text-sm lg:text-base font-bold mb-1 min-[1720px]:text-[31px]">
+                <h4
+                  class="text-sm lg:text-base font-bold mb-1 min-[1720px]:text-[31px]"
+                >
                   Instant Business Growth
                 </h4>
-                <p class="text-xs lg:text-sm min-[1720px]:text-lg text-gray-500">
+                <p
+                  class="text-xs lg:text-sm min-[1720px]:text-lg text-gray-500"
+                >
                   Maintain wireless scenarios after sure quality vectors future
                 </p>
               </div>
             </div>
 
             <div
+              data-aos="zoom-in"
+              data-aos-delay="100"
               class="p-5 xl:p-10 bg-white shadow-[0_0_10px_rgba(0,0,0,0.2)] rounded-r-[10px] border-l-4 border-[#145566] flex gap-5 items-center"
             >
               <div class="mb-3">
-                <img src="./images/services-page/icons/icon2.svg" alt="" />
+                <img src="./images/services-page/icons/icon2.svg" />
               </div>
               <div>
-                <h4 class="text-sm lg:text-base font-bold mb-1 min-[1720px]:text-[31px]">
+                <h4
+                  class="text-sm lg:text-base font-bold mb-1 min-[1720px]:text-[31px]"
+                >
                   24/7 Quality Service
                 </h4>
-                <p class="text-xs lg:text-sm min-[1720px]:text-lg text-gray-500">
+                <p
+                  class="text-xs lg:text-sm min-[1720px]:text-lg text-gray-500"
+                >
                   Maintain wireless scenarios after sure quality vectors future
                 </p>
               </div>
             </div>
 
             <div
+              data-aos="zoom-in"
+              data-aos-delay="100"
               class="p-5 xl:p-10 bg-white shadow-[0_0_10px_rgba(0,0,0,0.2)] rounded-r-[10px] border-l-4 border-[#145566] flex gap-5 items-center"
             >
               <div class="mb-3">
-                <img src="./images/services-page/icons/icon3.svg" alt="" />
+                <img src="./images/services-page/icons/icon3.svg" />
               </div>
               <div>
-                <h4 class="text-sm lg:text-basefont-bold mb-1 min-[1720px]:text-[31px]">
+                <h4
+                  class="text-sm lg:text-basefont-bold mb-1 min-[1720px]:text-[31px]"
+                >
                   Easy Customer Service
                 </h4>
-                <p class="text-xs lg:text-sm min-[1720px]:text-lg text-gray-500">
+                <p
+                  class="text-xs lg:text-sm min-[1720px]:text-lg text-gray-500"
+                >
                   Maintain wireless scenarios after sure quality vectors future
                 </p>
               </div>
             </div>
 
             <div
+              data-aos="zoom-in"
+              data-aos-delay="100"
               class="p-5 xl:p-10 bg-white shadow-[0_0_10px_rgba(0,0,0,0.2)] rounded-r-[10px] border-l-4 border-[#145566] flex gap-5 items-center"
             >
               <div class="mb-3">
-                <img src="./images/services-page/icons/icon4.svg" alt="" />
+                <img src="./images/services-page/icons/icon4.svg" />
               </div>
               <div>
-                <h4 class="text-sm lg:text-base font-bold mb-1 min-[1720px]:text-[31px]">
+                <h4
+                  class="text-sm lg:text-base font-bold mb-1 min-[1720px]:text-[31px]"
+                >
                   Quality Cost Service
                 </h4>
-                <p class="text-xs lg:text-sm min-[1720px]:text-lg text-gray-500">
+                <p
+                  class="text-xs lg:text-sm min-[1720px]:text-lg text-gray-500"
+                >
                   Maintain wireless scenarios after sure quality vectors future
                 </p>
               </div>
@@ -223,6 +262,8 @@
 
           <!-- DESCRIPTION -->
           <div
+            data-aos="fade-up"
+            data-aos-delay="250"
             class="xl:max-w-200 min-[1720px]:max-w-245 font-[Jost] text-[#403F3F] text-sm min-[1720px]:text-base"
           >
             <p
@@ -258,6 +299,8 @@
           >
             <!-- STEP -->
             <div
+              data-aos="flip-left"
+              data-aos-delay="100"
               class="text-center px-6 py-10 shadow-[0_0_10px_rgba(0,0,0,0.2)] rounded-[10px]"
             >
               <div
@@ -276,6 +319,8 @@
             </div>
 
             <div
+              data-aos="flip-left"
+              data-aos-delay="100"
               class="text-center px-6 py-10 shadow-[0_0_10px_rgba(0,0,0,0.2)] rounded-[10px]"
             >
               <div
@@ -294,6 +339,8 @@
             </div>
 
             <div
+              data-aos="flip-left"
+              data-aos-delay="100"
               class="text-center px-6 py-10 shadow-[0_0_10px_rgba(0,0,0,0.2)] rounded-[10px]"
             >
               <div
@@ -317,6 +364,8 @@
             class="xl:max-w-200 min-[1720px]:max-w-245 font-[Jost] text-[#403F3F] text-sm min-[1720px]:text-base"
           >
             <p
+              data-aos="fade-up"
+              data-aos-delay="350"
               class="leading-8 min-[1720px]:leading-12 mt-10 min-[1720px]:mt-20"
             >
               Conveniently predominate revolutionary quality vectors through
@@ -329,12 +378,16 @@
         </div>
 
         <!-- RIGHT CARD -->
-        <div class="xl:absolute right-0 top-0">
+        <div
+          data-aos="fade-left"
+          data-aos-delay="200"
+          class="xl:absolute right-0 top-0"
+        >
           <div
             class="bg-[#25758A] text-white p-6 rounded-xl w-full flex flex-col items-center text-center font-bold max-w-127.5 gap-3 min-[1720px]:gap-5 mx-auto"
           >
             <h3 class="w-50 mb-2">
-              <img src="./images/white-logo.svg" alt="" />
+              <img src="./images/white-logo.svg" />
             </h3>
             <p class="text-sm 2xl:text-[20px] min-[1720px]:text-[31px] mb-4">
               Need Help? We Are Here To Help You
@@ -342,18 +395,19 @@
             <button
               class="bg-white text-sm min-[1720px]:text-lg text-black px-8 py-3 min-[1720px]:px-8 min-[1720px]:py-3 rounded-xl"
             >
-              Contact Us
+              <a href="./locations.html#contact"> Contact Us </a>
             </button>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- CUSTOMER BENEFITS -->
     <section class="py-20">
       <div class="max-w-325 mx-auto px-6">
         <div class="grid md:grid-cols-2 gap-12 items-center">
           <!-- LEFT IMAGE -->
-          <div>
+          <div data-aos="fade-right">
             <img
               src="./images/services-page/image.jpg"
               alt="Customer Benefits"
@@ -362,7 +416,7 @@
           </div>
 
           <!-- RIGHT CONTENT -->
-          <div>
+          <div data-aos="fade-left">
             <h2 class="text-4xl font-medium mb-6 min-[1720px]:text-[61px]">
               Customer Benefits
             </h2>
@@ -380,9 +434,9 @@
             </p>
 
             <!-- LIST -->
-            <div class="space-y-4">
+            <div data-aos="fade-up" data-aos-delay="100" class="space-y-4">
               <div class="flex items-center gap-3">
-                <img src="./images/check.svg" alt="" />
+                <img src="./images/check.svg" />
                 <p
                   class="font-medium text-[#403F3F] font-[Jost] min-[1720px]:text-xl"
                 >
@@ -390,8 +444,12 @@
                 </p>
               </div>
 
-              <div class="flex items-center gap-3">
-                <img src="./images/check.svg" alt="" />
+              <div
+                data-aos="fade-up"
+                data-aos-delay="200"
+                class="flex items-center gap-3"
+              >
+                <img src="./images/check.svg" />
                 <p
                   class="font-medium text-[#403F3F] font-[Jost] min-[1720px]:text-xl"
                 >
@@ -399,8 +457,12 @@
                 </p>
               </div>
 
-              <div class="flex items-center gap-3">
-                <img src="./images/check.svg" alt="" />
+              <div
+                data-aos="fade-up"
+                data-aos-delay="300"
+                class="flex items-center gap-3"
+              >
+                <img src="./images/check.svg" />
                 <p
                   class="font-medium text-[#403F3F] font-[Jost] min-[1720px]:text-xl"
                 >
@@ -428,7 +490,7 @@
         class="relative flex flex-col xl:flex-row xl:items-end justify-between px-6 py-20 text-white max-w-7xl mx-auto"
       >
         <!-- Text -->
-        <div class="xl:flex-1">
+        <div data-aos="fade-up" class="xl:flex-1">
           <p
             class="uppercase tracking-[4px] text-sm min-[1701px]:text-[23px] opacity-80 mb-2"
           >
@@ -443,7 +505,7 @@
         </div>
 
         <!-- Form -->
-        <div class="xl:flex-1">
+        <div data-aos="fade-up" data-aos-delay="200" class="xl:flex-1">
           <div
             class="flex flex-col sm:flex-row items-stretch gap-4 max-w-2xl sm:-space-x-20 xl:p-4 mx-auto xl:mx-0"
           >
@@ -466,6 +528,7 @@
     <!-- FOOTER -->
     <footer id="footer" class="bg-[#145566] text-white font-[Jost]"></footer>
     <!-- JS -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
     <script src="./scripts/global.js"></script>
   </body>
 </html>
