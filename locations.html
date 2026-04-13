@@ -71,7 +71,8 @@
         </div>
 
         <!-- FORM (SMALLER) -->
-        <div id="contact"
+        <div
+          id="contact"
           data-aos="fade-left"
           class="bg-[#F6F6F6] px-6 md:px-12 py-12 flex flex-col justify-center lg:col-span-2"
         >
@@ -82,40 +83,66 @@
             most suitable services.
           </p>
 
-          <form class="space-y-7">
-            <input
-              data-aos="fade-up"
-              data-aos-delay="100"
-              type="text"
-              placeholder="Your Name"
-              class="text-[12px] w-full p-4 rounded-[10px] shadow-[0_5px_5px_rgba(0,0,0,0.2)] bg-white focus:outline-none focus:ring-2 focus:ring-teal-600"
-            />
+          <form id="contactForm" class="space-y-7">
+            <div class="input-container">
+              <input
+                data-aos="fade-up"
+                data-aos-delay="100"
+                type="text"
+                id="name"
+                data-required="true"
+                data-error="Please enter your name."
+                placeholder="Your Name"
+                class="text-[12px] w-full p-4 rounded-[10px] shadow-[0_5px_5px_rgba(0,0,0,0.2)] bg-white focus:outline-none focus:ring-2 focus:ring-teal-600"
+              />
+              <p class="hidden"></p>
+            </div>
 
-            <input
-              data-aos="fade-up"
-              data-aos-delay="200"
-              type="email"
-              placeholder="Your Email"
-              class="text-[12px] w-full p-4 rounded-[10px] shadow-[0_5px_5px_rgba(0,0,0,0.2)] bg-white focus:outline-none focus:ring-2 focus:ring-teal-600"
-            />
+            <div class="input-container">
+              <input
+                data-aos="fade-up"
+                data-aos-delay="200"
+                type="email"
+                id="email"
+                data-required="true"
+                data-error="Please enter your email."
+                placeholder="Your Email"
+                class="text-[12px] w-full p-4 rounded-[10px] shadow-[0_5px_5px_rgba(0,0,0,0.2)] bg-white focus:outline-none focus:ring-2 focus:ring-teal-600"
+              />
+              <p class="hidden"></p>
+              <p></p>
+            </div>
 
-            <input
-              data-aos="fade-up"
-              data-aos-delay="300"
-              type="text"
-              placeholder="Phone Number"
-              class="text-[12px] w-full p-4 rounded-[10px] shadow-[0_5px_5px_rgba(0,0,0,0.2)] bg-white focus:outline-none focus:ring-2 focus:ring-teal-600"
-            />
+            <div class="input-container">
+              <input
+                data-aos="fade-up"
+                data-aos-delay="300"
+                type="text"
+                id="number"
+                data-required="true"
+                data-error="Please enter your number."
+                placeholder="Phone Number"
+                class="text-[12px] w-full p-4 rounded-[10px] shadow-[0_5px_5px_rgba(0,0,0,0.2)] bg-white focus:outline-none focus:ring-2 focus:ring-teal-600"
+              />
+              <p class="hidden"></p>
+            </div>
 
-            <textarea
-              data-aos="fade-up"
-              data-aos-delay="400"
-              rows="5"
-              placeholder="Message.."
-              class="text-[12px] w-full p-4 rounded-[10px] shadow-[0_5px_5px_rgba(0,0,0,0.2)] bg-white focus:outline-none focus:ring-2 focus:ring-teal-600"
-            ></textarea>
+            <div class="input-container">
+              <textarea
+                data-aos="fade-up"
+                data-aos-delay="400"
+                rows="5"
+                id="message"
+                data-required="true"
+                data-error="Please enter your message."
+                placeholder="Message.."
+                class="text-[12px] w-full p-4 rounded-[10px] shadow-[0_5px_5px_rgba(0,0,0,0.2)] bg-white focus:outline-none focus:ring-2 focus:ring-teal-600"
+              ></textarea>
+              <p class="hidden"></p>
+            </div>
 
             <button
+              type="submit"
               class="text-[12px] font-[Jost] bg-[#25758A] text-white px-8 py-3 w-fit hover:bg-teal-800 transition"
               style="clip-path: polygon(10% 0, 100% 0, 90% 100%, 0% 100%)"
             >
@@ -183,5 +210,6 @@
     <!-- JS -->
     <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
     <script src="./scripts/global.js"></script>
+    <script src="./scripts/formValidation.js"></script>
   </body>
 </html>

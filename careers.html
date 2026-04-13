@@ -415,48 +415,72 @@
 
           <!-- RIGHT: Form -->
           <div>
-            <form class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-              <input
-                data-aos="fade-up"
-                data-aos-delay="100"
-                type="text"
-                placeholder="Your Name"
-                class="w-full p-6 text-[12px] rounded-[10px] shadow-[4px_4px_10px_rgba(0,0,0,0.2)] focus:outline-none"
-              />
+            <form id="contactForm" class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <div>
+                <input
+                  data-aos="fade-up"
+                  data-aos-delay="100"
+                  type="text"
+                  id="name"
+                  data-required="true"
+                  data-error="Please enter your name."
+                  placeholder="Your Name"
+                  class="w-full p-6 text-[12px] rounded-[10px] shadow-[4px_4px_10px_rgba(0,0,0,0.2)] focus:outline-none"
+                />
+                <p class="hidden"></p>
+              </div>
 
-              <input
-                data-aos="fade-up"
-                data-aos-delay="200"
-                type="email"
-                placeholder="Your Email"
-                class="w-full p-6 text-[12px] rounded-[10px] shadow-[4px_4px_10px_rgba(0,0,0,0.2)] focus:outline-none"
-              />
+              <div>
+                <input
+                  data-aos="fade-up"
+                  data-aos-delay="200"
+                  type="email"
+                  id="email"
+                  data-required="true"
+                  data-error="Please enter your email."
+                  placeholder="Your Email"
+                  class="w-full p-6 text-[12px] rounded-[10px] shadow-[4px_4px_10px_rgba(0,0,0,0.2)] focus:outline-none"
+                />
+                <p class="hidden"></p>
+              </div>
 
-              <input
-                data-aos="fade-up"
-                data-aos-delay="300"
-                type="text"
-                placeholder="Your Address"
-                class="w-full p-6 text-[12px] rounded-[10px] shadow-[4px_4px_10px_rgba(0,0,0,0.2)] focus:outline-none"
-              />
+              <div>
+                <input
+                  data-aos="fade-up"
+                  data-aos-delay="300"
+                  type="text"
+                  id="address"
+                  data-required="true"
+                  data-error="Please enter your address."
+                  placeholder="Your Address"
+                  class="w-full p-6 text-[12px] rounded-[10px] shadow-[4px_4px_10px_rgba(0,0,0,0.2)] focus:outline-none"
+                />
+                <p class="hidden"></p>
+              </div>
 
-              <input
-                data-aos="fade-up"
-                data-aos-delay="400"
-                type="text"
-                placeholder="Your Number"
-                class="w-full p-6 text-[12px] rounded-[10px] shadow-[4px_4px_10px_rgba(0,0,0,0.2)] focus:outline-none"
-              />
+              <div>
+                <input
+                  data-aos="fade-up"
+                  data-aos-delay="400"
+                  type="text"
+                  id="number"
+                  data-required="true"
+                  data-error="Please enter your number."
+                  placeholder="Your Number"
+                  class="w-full p-6 text-[12px] rounded-[10px] shadow-[4px_4px_10px_rgba(0,0,0,0.2)] focus:outline-none"
+                />
+                <p class="hidden"></p>
+              </div>
+              <!-- Button -->
+              <div data-aos="fade-up" data-aos-delay="500" class="mt-8">
+                <button type="submit"
+                  class="bg-[#145566] text-white px-8 min-[1701px]:px-11.25 font-semibold py-3.75 rounded-xl font-[Jost] transition lg:hover:bg-[#0f4452] lg:active:scale-95"
+                >
+                  Contact Us
+                </button>
+              </div>
             </form>
 
-            <!-- Button -->
-            <div data-aos="fade-up" data-aos-delay="500" class="mt-8">
-              <button
-                class="bg-[#145566] text-white px-8 min-[1701px]:px-11.25 font-semibold py-3.75 rounded-xl font-[Jost] transition lg:hover:bg-[#0f4452] lg:active:scale-95"
-              >
-                <a href="./locations.html#contact"> Contact Us </a>
-              </button>
-            </div>
           </div>
         </div>
       </div>
@@ -466,6 +490,7 @@
     <footer id="footer" class="bg-[#145566] text-white font-[Jost]"></footer>
     <!-- JS -->
     <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-    <script src="./scripts/global.js"></script>
+    <script src="./scripts/global.js"></script> 
+    <script src="./scripts/formValidation.js"></script>
   </body>
 </html>
