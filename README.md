@@ -11,7 +11,7 @@ AOS (Animate On Scroll) is used to enhance user experience with smooth entry ani
 ---
 
 ## 🔗 Live link
-
+https://modern-business-landing-pg.netlify.app/
 
 ## 🎨 Design Credit
 
@@ -36,7 +36,7 @@ AOS (Animate On Scroll) is used to enhance user experience with smooth entry ani
 
 ## 📸 Screenshots
 
-### Home / Hero View
+### Home Page
 <img src="./images/screenshots/home.png" width="400" />
 
 ### Services Page
